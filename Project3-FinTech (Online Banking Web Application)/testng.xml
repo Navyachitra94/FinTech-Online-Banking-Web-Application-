@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="pageType" value="login"/>
+    <classes>
+      <class name="test.TC001_LoginFunctionality"/>
+    </classes>
+  </test> 
+  
+  <test name="SignUpTests">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="pageType" value="signUp"/>
+    <classes>
+      <class name="test.TC002_SIgnUpFunctionality"/>
+    </classes>
+  </test> 
+</suite>
